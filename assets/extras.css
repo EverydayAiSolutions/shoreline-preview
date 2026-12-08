@@ -77,4 +77,4 @@ a.swiper-pagination-bullet{display:inline-block}
 a.swiper-pagination-bullet{position:relative}
 a.swiper-pagination-bullet::after{content:"";position:absolute;top:-10px;bottom:-10px;left:-3px;right:-3px}
 /* Beat-the-Heat photo is 16:9: on tablet/desktop fit it to the card height, as live does */
-@media(min-width:768px){.elementor-post__thumbnail img[src*="Summer-Heat"]{height:100%;width:auto}}
+@media(min-width:768px){.elementor-post__thumbnail img[src*="Summer-Heat"]{height:100%!important;width:auto!important}}
