@@ -61,8 +61,6 @@ a.swiper-pagination-bullet{display:inline-block}
 .elementor-location-header .elementor-container,.elementor-location-header .elementor-column,.elementor-location-header .elementor-widget-wrap,.elementor-location-header .elementor-inner-section,.elementor-location-header .elementor-widget-nav-menu,.elementor-location-header .elementor-widget-nav-menu .elementor-widget-container{position:static}
 .elementor-location-header .elementor-nav-menu--stretch .elementor-nav-menu__container.elementor-nav-menu--dropdown{position:absolute;left:0;top:46px;width:100vw;margin-top:0;border-radius:0}
 
-/* ---- QA pass Dec 8: thumbnails fill their card like the live site ---- */
-.elementor-post__thumbnail img{width:100%;height:100%;object-fit:cover;object-position:center}
 /* ---- mobile menu: Meet the Team opens on tap (no scripts) ---- */
 .elementor-nav-menu--dropdown li.menu-item-has-children:hover>ul.sub-menu,.elementor-nav-menu--dropdown li.menu-item-has-children:focus-within>ul.sub-menu{display:block}
 /* ---- "You are being directed to a third-party website" popup (CSS-only, matches live) ---- */
