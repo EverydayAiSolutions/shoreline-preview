@@ -75,3 +75,6 @@ a.swiper-pagination-bullet{display:inline-block}
 .kpop-in img{width:250px;height:auto;max-width:100%}
 .kpop-in p{color:#2D7291;font-size:17px;line-height:1.55;letter-spacing:.3px;margin:22px 0 22px}
 .kpop-go{display:inline-block;background:#2B6E8B;color:#fff;text-decoration:none;text-transform:uppercase;letter-spacing:1px;font-size:15px;padding:12px 28px;border-radius:3px}
+/* bigger invisible tap area for the testimonial dots (look unchanged) */
+a.swiper-pagination-bullet{position:relative}
+a.swiper-pagination-bullet::after{content:"";position:absolute;top:-10px;bottom:-10px;left:-3px;right:-3px}
