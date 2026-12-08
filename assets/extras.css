@@ -1,0 +1,62 @@
+/* ---- look-alike webfonts (the live site's Avenir LT Std + Optimus Princeps are licensed, so not copied) ---- */
+@font-face{font-family:"Optimus Princeps";src:url(fonts/cinzel-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap;size-adjust:90%}
+@font-face{font-family:"Optimus Princeps";src:url(fonts/cinzel-600.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap;size-adjust:90%}
+@font-face{font-family:"Nunito Sans";src:url(fonts/nunito.woff2) format("woff2");font-weight:200 1000;font-display:swap}
+@font-face{font-family:"Avenir";src:url(fonts/nunito-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Avenir";src:url(fonts/nunito-400.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Avenir";src:url(fonts/nunito-900.woff2) format("woff2");font-weight:900;font-style:normal;font-display:swap}
+/* ---- nav toggle (CSS-only replacement for Elementor's JS) ---- */
+.navchk{position:absolute;opacity:0;pointer-events:none;width:0;height:0}
+label.elementor-menu-toggle{cursor:pointer}
+.navchk:checked+.elementor-menu-toggle+.elementor-nav-menu__container{transform:scaleY(1)!important;max-height:90vh!important}
+.navchk:checked+.elementor-menu-toggle .elementor-menu-toggle__icon--open{display:none}
+.navchk:checked+.elementor-menu-toggle .elementor-menu-toggle__icon--close{display:inline-block}
+.elementor-nav-menu--main .elementor-nav-menu li:hover>ul.sub-menu,.elementor-nav-menu--main .elementor-nav-menu li:focus-within>ul.sub-menu{display:block;width:auto;min-width:240px}
+/* ---- carousels (scroll-snap replacement for Swiper) ---- */
+.elementor-main-swiper.swiper{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.elementor-main-swiper.swiper::-webkit-scrollbar{display:none}
+.elementor-main-swiper .swiper-wrapper{display:flex;transform:none!important}
+.elementor-widget-testimonial-carousel .swiper-slide,.elementor-widget-media-carousel .swiper-slide{scroll-snap-align:start}
+a.swiper-pagination-bullet{display:inline-block}
+.elementor-widget-testimonial-carousel .swiper-pagination{position:static;margin-top:-14px;text-align:center}
+/* ---- form placeholder ---- */
+.formph{border:2px dashed #2D7291;background:#E6F7FF;border-radius:8px;padding:40px 28px;text-align:center;font-family:"Avenir",sans-serif;font-size:17px;color:#000;min-height:280px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.formph strong{font-family:"Optimus Princeps",serif;font-size:26px;letter-spacing:1px;text-transform:uppercase;color:#2D7291;font-weight:600}
+.formph p{margin:.6em 0 1em}.formph small{display:block;margin-top:14px;color:#555}
+.formph .elementor-button{display:inline-block;background:#2D7291;color:#fff;padding:14px 28px;border-radius:2px;text-decoration:none;letter-spacing:1px;text-transform:uppercase;font-size:15px}
+/* ---- preview ribbon ---- */
+.preview-ribbon{position:fixed;bottom:0;left:50px;z-index:9999;background:rgba(200,30,30,.88);color:#fff;font:700 11px/1 sans-serif;letter-spacing:2px;text-transform:uppercase;padding:5px 12px 5px 10px;border-top-left-radius:8px;border-top-right-radius:8px;pointer-events:none}
+/* ---- accessibility icon (static look-alike) ---- */
+.ally-btn{position:fixed;left:8px;bottom:18px;width:34px;height:34px;z-index:9990;display:block;line-height:0}
+.ally-btn svg{width:100%;height:100%}
+/* ---- Klara widget look-alike ---- */
+.klara-ph{position:fixed;right:12px;bottom:12px;z-index:9995;font-family:"Nunito Sans",Helvetica,Arial,sans-serif;font-size:15px;color:#222}
+.klara-ph .k-chk,.klara-ph .k-chk-m{position:absolute;opacity:0;pointer-events:none}
+.k-card{display:none;position:absolute;right:0;bottom:84px;width:340px;height:min(540px,calc(100vh - 110px));background:#fff;border-radius:6px 6px 14px 14px;box-shadow:0 4px 24px rgba(0,0,0,.25);overflow:hidden}
+.k-chk:checked~.k-card{display:block}
+.k-avatar{position:absolute;left:15px;top:6px;width:34px;height:34px;border-radius:50%;object-fit:cover}
+.k-hi{position:absolute;left:16px;top:55px;font-size:13px;line-height:16px}
+.k-name{position:absolute;left:16px;top:76px;font-size:18px;line-height:24px;letter-spacing:.2px}
+.k-box{position:absolute;left:16px;right:16px;top:114px;background:#f6f6f6;border-radius:8px;padding:19px 16px 16px;font-size:15px;line-height:24px}
+.k-box p{margin:0 0 28px}
+.k-send{display:block;text-align:center;background:#3d33a8;color:#fff;border-radius:8px;padding:10px 8px;text-decoration:none;font-size:15px;line-height:24px}
+.k-foot{position:absolute;left:0;right:0;bottom:0;text-align:center;font-size:12px;line-height:20px;padding:13px;background:#fff;box-shadow:0 -8px 8px -8px rgba(0,0,0,.18);color:#555}
+.k-foot a{color:#3d33a8}
+.k-btn{position:absolute;right:0;bottom:0;width:48px;height:48px;border-radius:50%;background:#3d33a8;box-shadow:0 0 0 2px rgba(255,255,255,.5),0 2px 8px rgba(0,0,0,.35);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.k-btn svg{width:24px;height:24px}
+.k-btn-m{display:none}
+.k-m-txt{display:none}
+.k-ic-c{display:none}
+.k-chk:not(:checked)~.k-btn-d .k-ic-x{display:none}.k-chk:not(:checked)~.k-btn-d .k-ic-c{display:block}
+@media(max-width:600px){
+ .k-btn-d{display:none}.k-btn-m{display:flex}
+ .k-chk:checked~.k-card{display:none}
+ .k-chk-m:checked~.k-card{display:block;width:calc(100vw - 20px);right:0}
+ .k-chk-m:not(:checked)~.k-btn-m{width:auto;height:38px;border-radius:19px;padding:0 20px}
+ .k-chk-m:not(:checked)~.k-btn-m .k-ic-x,.k-chk-m:not(:checked)~.k-btn-m .k-ic-c{display:none}
+ .k-chk-m:not(:checked)~.k-btn-m .k-m-txt{display:block;color:#fff;font-size:14px;white-space:nowrap;line-height:38px}
+ .preview-ribbon{left:50px}
+}
+/* stretch the mobile dropdown to full viewport width without JS: let the full-width section be its containing block */
+.elementor-location-header .elementor-container,.elementor-location-header .elementor-column,.elementor-location-header .elementor-widget-wrap,.elementor-location-header .elementor-inner-section,.elementor-location-header .elementor-widget-nav-menu,.elementor-location-header .elementor-widget-nav-menu .elementor-widget-container{position:static}
+.elementor-location-header .elementor-nav-menu--stretch .elementor-nav-menu__container.elementor-nav-menu--dropdown{position:absolute;left:0;top:46px;width:100vw;margin-top:0;border-radius:0}
